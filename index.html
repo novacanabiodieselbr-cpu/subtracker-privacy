@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SubTracker - Politica de Privacidade</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1F2937; line-height: 1.7; padding: 32px; max-width: 800px; margin: 0 auto; }
+    h1 { font-size: 28px; color: #6366F1; margin-bottom: 8px; }
+    h2 { font-size: 20px; color: #374151; margin-top: 32px; margin-bottom: 12px; }
+    p { margin-bottom: 16px; color: #4B5563; }
+    ul { margin-bottom: 16px; padding-left: 24px; color: #4B5563; }
+    li { margin-bottom: 8px; }
+    .date { color: #9CA3AF; font-size: 14px; margin-bottom: 32px; }
+    .highlight { background: #F3F4F6; border-left: 4px solid #6366F1; padding: 16px; border-radius: 0 8px 8px 0; margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+  <h1>Politica de Privacidade</h1>
+  <p class="date">Ultima atualizacao: 11 de fevereiro de 2026</p>
+
+  <div class="highlight">
+    <p><strong>Resumo:</strong> O SubTracker nao acessa sua conta bancaria. Seus dados de assinaturas ficam armazenados localmente no dispositivo e, opcionalmente, sincronizados na nuvem via sua conta Google. Nao vendemos seus dados.</p>
+  </div>
+
+  <h2>1. Dados que coletamos</h2>
+  <p>O SubTracker coleta os seguintes dados:</p>
+  <ul>
+    <li><strong>Dados de conta:</strong> Endereco de email e nome (via Google Sign-In) para autenticacao e sincronizacao na nuvem.</li>
+    <li><strong>Dados de assinaturas:</strong> Nome, preco, ciclo de cobranca e datas de renovacao das assinaturas que voce cadastra manualmente.</li>
+    <li><strong>Dados de email (opcional):</strong> Se voce ativar a deteccao por email, o app analisa assuntos e remetentes de emails para identificar assinaturas. O conteudo dos emails nao e armazenado.</li>
+    <li><strong>Dados de compra:</strong> Informacoes de transacao ao adquirir o plano premium, processadas pela Google Play.</li>
+    <li><strong>Identificadores de publicidade:</strong> O Google AdMob coleta identificadores do dispositivo para exibir anuncios (somente na versao gratuita).</li>
+  </ul>
+
+  <h2>2. Como usamos seus dados</h2>
+  <ul>
+    <li>Fornecer a funcionalidade principal do app (rastreamento de assinaturas)</li>
+    <li>Sincronizar seus dados entre dispositivos (opcional)</li>
+    <li>Enviar notificacoes de renovacao</li>
+    <li>Exibir anuncios relevantes (versao gratuita)</li>
+    <li>Processar compras no app</li>
+  </ul>
+
+  <h2>3. Armazenamento dos dados</h2>
+  <p>Seus dados de assinaturas sao armazenados:</p>
+  <ul>
+    <li><strong>Localmente:</strong> No armazenamento do dispositivo (AsyncStorage).</li>
+    <li><strong>Na nuvem (opcional):</strong> No Supabase (infraestrutura segura com criptografia em transito e em repouso) quando voce faz login.</li>
+  </ul>
+
+  <h2>4. Compartilhamento de dados</h2>
+  <p>Nao vendemos, alugamos ou compartilhamos seus dados pessoais com terceiros, exceto:</p>
+  <ul>
+    <li><strong>Google AdMob:</strong> Identificadores do dispositivo para exibicao de anuncios (versao gratuita). Consulte a <a href="https://policies.google.com/privacy">Politica de Privacidade do Google</a>.</li>
+    <li><strong>Google Play:</strong> Para processamento de compras no app.</li>
+    <li><strong>Supabase:</strong> Para armazenamento na nuvem. Consulte a <a href="https://supabase.com/privacy">Politica de Privacidade do Supabase</a>.</li>
+  </ul>
+
+  <h2>5. Seguranca</h2>
+  <p>Utilizamos medidas de seguranca para proteger seus dados:</p>
+  <ul>
+    <li>Autenticacao via Google Sign-In (OAuth 2.0)</li>
+    <li>Tokens armazenados em SecureStore (armazenamento criptografado do dispositivo)</li>
+    <li>Row Level Security (RLS) no banco de dados - cada usuario acessa apenas seus proprios dados</li>
+    <li>Conexoes criptografadas (HTTPS/TLS)</li>
+  </ul>
+
+  <h2>6. Seus direitos</h2>
+  <p>Voce tem direito a:</p>
+  <ul>
+    <li>Acessar todos os seus dados pelo app</li>
+    <li>Exportar seus dados (CSV ou PDF)</li>
+    <li>Excluir seus dados a qualquer momento (nas configuracoes do app)</li>
+    <li>Revogar o acesso ao email (nas configuracoes do Google)</li>
+    <li>Usar o app sem criar conta (modo offline)</li>
+  </ul>
+
+  <h2>7. Dados de criancas</h2>
+  <p>O SubTracker nao e destinado a menores de 13 anos. Nao coletamos intencionalmente dados de criancas.</p>
+
+  <h2>8. Alteracoes nesta politica</h2>
+  <p>Podemos atualizar esta politica periodicamente. Alteracoes significativas serao comunicadas por meio de uma atualizacao do app.</p>
+
+  <h2>9. Contato</h2>
+  <p>Para duvidas sobre privacidade, entre em contato:</p>
+  <p>Email: <strong>alternativasderenda@gmail.com</strong></p>
+</body>
+</html>
